@@ -1,0 +1,28 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.120'
+}
+group = 'dev.aggressivespawners'
+version = '0.1.0'
+base.archivesName = 'aggressive-spawners-1.21.1'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge {
+    version = '21.1.215'
+    runs {
+        client { client() }
+        server { server() }
+    }
+    mods {
+        aggressive_spawners { sourceSet sourceSets.main }
+    }
+}
+
+repositories {
+    maven {
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup 'maven.modrinth' }
+    }
+}
+dependencies {
+    implementation 'maven.modrinth:yacl:3.8.2+1.21.1-neoforge'
+}

@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.aggressivespawners.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["BaseSpawnerMixin", "MonsterMixin", "MiningMixin"],
+  "injectors": {"defaultRequire": 1}
+}
